@@ -1,0 +1,82 @@
+{
+  "status": "completed",
+  "created_at": "2026-10-12T23:43:06.512963+00:00",
+  "visible": true,
+  "terminal_output": true,
+  "checkpoint": "./build/runs/low-rate-20261012-193130/candidate.pt",
+  "working_directory": ".",
+  "evaluation_games": 500,
+  "evaluation_seed": 5000000,
+  "bootstrap_repetitions": 3000,
+  "bootstrap_seed": 20261012,
+  "learning": false,
+  "checkpoint_writes": false,
+  "checkpoint_sha256": "f8aefb39010fcbbb20851046f71aefc48f744a24a62c06df1970d6a8c834bc6b",
+  "started_at": "2026-10-12T23:43:08.937962+00:00",
+  "updated_at": "2026-10-12T23:43:25.771558+00:00",
+  "commands": {
+    "network": [
+      "./build/runs/low-rate-fresh-20261012-193130/2048_ai",
+      "--eval",
+      "--no-lookahead",
+      "--episodes",
+      "500",
+      "--seed",
+      "5000000",
+      "--model",
+      "./build/runs/low-rate-20261012-193130/candidate.pt",
+      "--csv",
+      "./build/runs/low-rate-fresh-20261012-193130/network-evaluation.csv",
+      "--delay-ms",
+      "0"
+    ],
+    "lookahead": [
+      "./build/runs/low-rate-fresh-20261012-193130/2048_ai",
+      "--eval",
+      "--lookahead",
+      "--episodes",
+      "500",
+      "--seed",
+      "5000000",
+      "--model",
+      "./build/runs/low-rate-20261012-193130/candidate.pt",
+      "--csv",
+      "./build/runs/low-rate-fresh-20261012-193130/lookahead-evaluation.csv",
+      "--delay-ms",
+      "0"
+    ]
+  },
+  "results": {
+    "network": {
+      "games": 500,
+      "mean_score": 7222.32,
+      "median_score": 6762.0,
+      "1024+": 123,
+      "2048+": 2,
+      "truncated": 0,
+      "process_seconds": 3.6196035421453416,
+      "seconds": 3.15,
+      "moves": 238332,
+      "moves_per_second": 75706.88
+    },
+    "lookahead": {
+      "games": 500,
+      "mean_score": 15187.416,
+      "median_score": 15136.0,
+      "1024+": 422,
+      "2048+": 82,
+      "truncated": 0,
+      "process_seconds": 13.156453874893486,
+      "seconds": 12.95,
+      "moves": 433736,
+      "moves_per_second": 33494.31
+    }
+  },
+  "checkpoint_unchanged": true,
+  "paired_mean_score_difference": 7965.096,
+  "paired_bootstrap_95_interval": [
+    7364.88,
+    8590.856
+  ],
+  "finished_at": "2026-10-12T23:43:25.771541+00:00"
+}

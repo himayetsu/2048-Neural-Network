@@ -1,0 +1,17 @@
+{
+  "command": [
+    "./build/2048_ai",
+    "--eval",
+    "--episodes",
+    "20",
+    "--model",
+    "./build/runs/train-50000-20261012-173329/visible/model.pt",
+    "--delay-ms",
+    "80",
+    "--csv",
+    "./build/runs/train-50000-20261012-173329/visible/demo-20261012-180616/games.csv"
+  ],
+  "mode": "visible evaluation demo",
+  "games": 20,
+  "model_training_episodes": 55000
+}

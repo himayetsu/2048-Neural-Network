@@ -1,0 +1,131 @@
+{
+  "status": "completed",
+  "created_at": "2026-10-12T23:39:22.859721+00:00",
+  "visible": true,
+  "terminal_output": true,
+  "working_directory": ".",
+  "python": "python3",
+  "executable": "./build/runs/low-rate-20261012-193130/2048_ai",
+  "executable_install_pending": false,
+  "source_checkpoint": "./build/runs/efficiency-20261012-2311/frozen.pt",
+  "initial_episodes": 126492,
+  "initial_steps": 44991052,
+  "environment_step_budget": 2000000,
+  "evaluation_games": 500,
+  "evaluation_seed": 4000000,
+  "training_options": [
+    "--no-lookahead",
+    "--train-every",
+    "8",
+    "--learning-rate",
+    "0.00001"
+  ],
+  "inherited_settings": {
+    "gamma": 0.99,
+    "n_step": 1,
+    "symmetry_augmentation": false
+  },
+  "learning_rate": 1e-05,
+  "train_every": 8,
+  "evaluation_policies": [
+    "--no-lookahead",
+    "--lookahead"
+  ],
+  "source_checkpoint_sha256": "b695716fcb3df3d2077bfdc829e00d50a11496f745da799578912a80021a9244",
+  "executable_sha256": "425127e68d315327897040ece18fb269bf43d986af088e3821373c00f8ca3e07",
+  "checkpoint": "./build/runs/low-rate-20261012-193130/candidate.pt",
+  "started_at": "2026-10-12T23:39:59.038444+00:00",
+  "updated_at": "2026-10-12T23:42:28.141004+00:00",
+  "commands": {
+    "training": [
+      "./build/runs/low-rate-20261012-193130/2048_ai",
+      "--episodes",
+      "1000000",
+      "--max-training-steps",
+      "2000000",
+      "--model",
+      "./build/runs/low-rate-20261012-193130/candidate.pt",
+      "--csv",
+      "./build/runs/low-rate-20261012-193130/training.csv",
+      "--delay-ms",
+      "0",
+      "--no-lookahead",
+      "--train-every",
+      "8",
+      "--learning-rate",
+      "0.00001"
+    ],
+    "network": [
+      "./build/runs/low-rate-20261012-193130/2048_ai",
+      "--eval",
+      "--no-lookahead",
+      "--episodes",
+      "500",
+      "--seed",
+      "4000000",
+      "--model",
+      "./build/runs/low-rate-20261012-193130/candidate.pt",
+      "--csv",
+      "./build/runs/low-rate-20261012-193130/network-evaluation.csv",
+      "--delay-ms",
+      "0"
+    ],
+    "lookahead": [
+      "./build/runs/low-rate-20261012-193130/2048_ai",
+      "--eval",
+      "--lookahead",
+      "--episodes",
+      "500",
+      "--seed",
+      "4000000",
+      "--model",
+      "./build/runs/low-rate-20261012-193130/candidate.pt",
+      "--csv",
+      "./build/runs/low-rate-20261012-193130/lookahead-evaluation.csv",
+      "--delay-ms",
+      "0"
+    ]
+  },
+  "training": {
+    "seconds": 132.61,
+    "moves": 2000000,
+    "moves_per_second": 15081.45,
+    "process_seconds": 133.0579765830189,
+    "completed_games": 4683,
+    "completed_game_moves": 1999770,
+    "partial_game_moves": 230,
+    "saved_steps": 46991052,
+    "saved_episodes": 131175,
+    "truncated_games": 0
+  },
+  "results": {
+    "network": {
+      "games": 500,
+      "mean_score": 7299.24,
+      "median_score": 6880.0,
+      "1024+": 123,
+      "2048+": 2,
+      "truncated": 0,
+      "process_seconds": 3.3406172920949757,
+      "seconds": 3.12,
+      "moves": 240682,
+      "moves_per_second": 77020.7
+    },
+    "lookahead": {
+      "games": 500,
+      "mean_score": 15291.28,
+      "median_score": 14740.0,
+      "1024+": 432,
+      "2048+": 87,
+      "truncated": 0,
+      "process_seconds": 12.690701457904652,
+      "seconds": 12.47,
+      "moves": 435910,
+      "moves_per_second": 34943.36
+    }
+  },
+  "evaluation_checkpoint_unchanged": true,
+  "trained_checkpoint_sha256": "f8aefb39010fcbbb20851046f71aefc48f744a24a62c06df1970d6a8c834bc6b",
+  "finished_at": "2026-10-12T23:42:28.140999+00:00",
+  "executable_verified": true
+}

@@ -1,0 +1,65 @@
+{
+  "status": "completed",
+  "created_at": "2026-10-12T23:14:06.658267+00:00",
+  "source_checkpoint": "./build/runs/train-1000000-20261012-182155/model.pt",
+  "frozen_checkpoint": "./build/runs/efficiency-20261012-2311/frozen.pt",
+  "visible": true,
+  "environment_step_budget": 2000000,
+  "evaluation_games": 500,
+  "evaluation_seed": 4000000,
+  "baseline_options": [],
+  "candidate_options": [
+    "--efficient"
+  ],
+  "old_run": "./build/runs/train-1000000-20261012-182155",
+  "working_directory": ".",
+  "initial_episodes": 126492,
+  "initial_steps": 44991052,
+  "started_at": "2026-10-12T23:18:14.857130+00:00",
+  "updated_at": "2026-10-12T23:24:33.388081+00:00",
+  "results": {
+    "frozen": {
+      "mean_score": 7074.576,
+      "median_score": 6928.0,
+      "games": 500,
+      "1024+": 123,
+      "2048+": 1
+    },
+    "baseline": {
+      "mean_score": 6391.352,
+      "median_score": 6430.0,
+      "games": 500,
+      "1024+": 74,
+      "2048+": 1
+    },
+    "candidate": {
+      "mean_score": 5064.328,
+      "median_score": 4016.0,
+      "games": 500,
+      "1024+": 38,
+      "2048+": 0
+    }
+  },
+  "training": {
+    "baseline": {
+      "seconds": 233.77,
+      "moves": 2000000,
+      "moves_per_second": 8555.58,
+      "process_seconds": 233.9785877498798,
+      "completed_games": 4951
+    },
+    "candidate": {
+      "seconds": 135.12,
+      "moves": 2000000,
+      "moves_per_second": 14801.88,
+      "process_seconds": 135.33200387493707,
+      "completed_games": 6822
+    }
+  },
+  "paired_mean_score_difference": -1327.024,
+  "paired_bootstrap_95_interval": [
+    -1716.92,
+    -954.88
+  ],
+  "finished_at": "2026-10-12T23:24:33.388067+00:00"
+}

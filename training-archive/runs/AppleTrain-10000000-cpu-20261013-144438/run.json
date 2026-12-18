@@ -1,0 +1,202 @@
+{
+  "status": "stopped",
+  "created_at": "2026-10-13T14:45:17.214259+00:00",
+  "model_name": "AppleTrain",
+  "working_directory": ".",
+  "initial_episodes": 1675746,
+  "target_episodes": 10000000,
+  "requested_additional_episodes": 8324254,
+  "source_checkpoint": "./build/runs/train-10000000-mps-20261013-143742/model.pt",
+  "source_best_checkpoint": "./build/runs/train-10000000-mps-20261013-143742/best.pt",
+  "original_run": "./build/runs/train-10000000-mps-20261013-143742",
+  "visible": true,
+  "terminal_output": true,
+  "evaluation_visible": true,
+  "chunk_episodes": 50000,
+  "python": "python3",
+  "command": [
+    "./build/runs/AppleTrain-10000000-cpu-20261013-144438/2048_ai",
+    "--device",
+    "cpu",
+    "--no-lookahead",
+    "--learning-rate",
+    "0.00001",
+    "--train-every",
+    "8"
+  ],
+  "evaluation_command": [
+    "./build/runs/AppleTrain-10000000-cpu-20261013-144438/2048_ai",
+    "--device",
+    "cpu",
+    "--eval",
+    "--lookahead"
+  ],
+  "initialization_command": [
+    "./build/runs/AppleTrain-10000000-cpu-20261013-144438/2048_ai",
+    "--device",
+    "cpu",
+    "--episodes",
+    "0",
+    "--lookahead"
+  ],
+  "initialize_training_from_best": false,
+  "benchmark_initial_best": false,
+  "selection_evaluation_seed": 20000000,
+  "final_best_evaluation_seed": 30000000,
+  "training_seed": 42,
+  "benchmark_policy": "lookahead",
+  "training_device": "cpu",
+  "evaluation_device": "cpu",
+  "training_settings": {
+    "learning_rate": 1e-05,
+    "gamma": 0.99,
+    "n_step": 1,
+    "symmetry": false,
+    "lookahead": false,
+    "train_every": 8,
+    "target_update_every": 125,
+    "device": "cpu"
+  },
+  "initial_best_metrics": {
+    "games": 500,
+    "seed": 20000000,
+    "mean_score": 25306.632,
+    "median_score": 27162.0,
+    "tile_counts": {
+      "128": 500,
+      "256": 500,
+      "512": 499,
+      "1024": 488,
+      "2048": 336,
+      "4096": 3
+    },
+    "truncated_games": 0,
+    "csv": "./build/runs/train-10000000-20261013-061322/chunks/chunk-0006/evaluation.csv",
+    "log": "./build/runs/train-10000000-20261013-061322/chunks/chunk-0006/evaluation.log",
+    "timing": {
+      "exit_code": 0,
+      "started_at": "2026-10-13T09:11:05.451037+00:00",
+      "finished_at": "2026-10-13T09:11:26.116040+00:00",
+      "elapsed_seconds": 20.664758125087246
+    }
+  },
+  "high_score": 37888,
+  "max_tile_ever": 2048,
+  "executable_sha256": "61afebd35c707f29bee94ef879746a71863f45bdc76cb075ab22a15ee7a03ac5",
+  "source_checkpoint_sha256": "623cf006c73f69f84e09c1aab9bb822c165a9986468f6e09ddc28a63ea93d9bf",
+  "source_best_checkpoint_sha256": "d65278745b776a384df966714aecffb1df8a24bbeb51a0ca1e71053e2cbb6705",
+  "best_metrics": {
+    "games": 500,
+    "seed": 20000000,
+    "mean_score": 25306.632,
+    "median_score": 27162.0,
+    "tile_counts": {
+      "128": 500,
+      "256": 500,
+      "512": 499,
+      "1024": 488,
+      "2048": 336,
+      "4096": 3
+    },
+    "truncated_games": 0,
+    "csv": "./build/runs/train-10000000-20261013-061322/chunks/chunk-0006/evaluation.csv",
+    "log": "./build/runs/train-10000000-20261013-061322/chunks/chunk-0006/evaluation.log",
+    "timing": {
+      "exit_code": 0,
+      "started_at": "2026-10-13T09:11:05.451037+00:00",
+      "finished_at": "2026-10-13T09:11:26.116040+00:00",
+      "elapsed_seconds": 20.664758125087246
+    }
+  },
+  "chunks": [
+    {
+      "index": 1,
+      "initial_episodes": 1675746,
+      "target_episodes": 1725746,
+      "directory": "./build/runs/AppleTrain-10000000-cpu-20261013-144438/chunks/chunk-0001",
+      "training_csv": "./build/runs/AppleTrain-10000000-cpu-20261013-144438/chunks/chunk-0001/training.csv",
+      "training_log": "./build/runs/AppleTrain-10000000-cpu-20261013-144438/chunks/chunk-0001/training.log",
+      "snapshot": "./build/runs/AppleTrain-10000000-cpu-20261013-144438/chunks/chunk-0001/model.pt",
+      "training_command": [
+        "./build/runs/AppleTrain-10000000-cpu-20261013-144438/2048_ai",
+        "--device",
+        "cpu",
+        "--no-lookahead",
+        "--learning-rate",
+        "0.00001",
+        "--train-every",
+        "8",
+        "--episodes",
+        "50000",
+        "--model",
+        "./build/runs/AppleTrain-10000000-cpu-20261013-144438/model.pt",
+        "--csv",
+        "./build/runs/AppleTrain-10000000-cpu-20261013-144438/chunks/chunk-0001/training.csv",
+        "--delay-ms",
+        "0"
+      ],
+      "training_timing": {
+        "exit_code": 0,
+        "started_at": "2026-10-13T14:45:21.025729+00:00",
+        "finished_at": "2026-10-13T15:11:56.627060+00:00",
+        "elapsed_seconds": 1595.595478542149
+      },
+      "checkpoint_state": {
+        "epsilon": 0.00999999046,
+        "steps": 867011185,
+        "episodes": 1721260
+      },
+      "training_rows": 45514
+    }
+  ],
+  "started_at": "2026-10-13T14:45:20.361269+00:00",
+  "completed_episodes": 1721260,
+  "training_rows": 45514,
+  "truncated_training_games": 0,
+  "model_path": "./build/runs/AppleTrain-10000000-cpu-20261013-144438/model.pt",
+  "best_model_path": "./build/runs/AppleTrain-10000000-cpu-20261013-144438/best.pt",
+  "training_csv": "./build/runs/AppleTrain-10000000-cpu-20261013-144438/training.csv",
+  "training_log": "./build/runs/AppleTrain-10000000-cpu-20261013-144438/training.log",
+  "evaluation_log": "./build/runs/AppleTrain-10000000-cpu-20261013-144438/evaluation.log",
+  "updated_at": "2026-10-13T15:11:56.878190+00:00",
+  "active_command": [
+    "./build/runs/AppleTrain-10000000-cpu-20261013-144438/2048_ai",
+    "--device",
+    "cpu",
+    "--no-lookahead",
+    "--learning-rate",
+    "0.00001",
+    "--train-every",
+    "8",
+    "--episodes",
+    "50000",
+    "--model",
+    "./build/runs/AppleTrain-10000000-cpu-20261013-144438/model.pt",
+    "--csv",
+    "./build/runs/AppleTrain-10000000-cpu-20261013-144438/chunks/chunk-0001/training.csv",
+    "--delay-ms",
+    "0"
+  ],
+  "phase_started_at": "2026-10-13T14:45:21.025729+00:00",
+  "last_phase_timing": {
+    "exit_code": 0,
+    "started_at": "2026-10-13T14:45:21.025729+00:00",
+    "finished_at": "2026-10-13T15:11:56.627060+00:00",
+    "elapsed_seconds": 1595.595478542149
+  },
+  "checkpoint_state": {
+    "epsilon": 0.00999999046,
+    "steps": 867011185,
+    "episodes": 1721260
+  },
+  "best_checkpoint_state": {
+    "epsilon": 0.00999999046,
+    "steps": 551559693,
+    "episodes": 1121071
+  },
+  "current_chunk": 1,
+  "active_training_csv": "./build/runs/AppleTrain-10000000-cpu-20261013-144438/chunks/chunk-0001/training.csv",
+  "active_training_log": "./build/runs/AppleTrain-10000000-cpu-20261013-144438/chunks/chunk-0001/training.log",
+  "stopped_at": "2026-10-13T15:11:56.878186+00:00",
+  "stop_reason": "Training stopped before the chunk completed; benchmark skipped"
+}

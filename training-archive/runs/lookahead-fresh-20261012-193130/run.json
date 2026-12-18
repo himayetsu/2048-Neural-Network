@@ -1,0 +1,90 @@
+{
+  "status": "completed",
+  "created_at": "2026-10-12T23:35:57.914780+00:00",
+  "visible": true,
+  "terminal_output": true,
+  "checkpoint": "./build/runs/efficiency-20261012-2311/frozen.pt",
+  "working_directory": ".",
+  "python": "python3",
+  "executable": "./build/runs/lookahead-fresh-20261012-193130/2048_ai",
+  "source_executable": "./build/runs/lookahead-20261012-193130/2048_ai",
+  "executable_sha256": "40cc921afe5e1e79bc525b9252c6dfb22048e3ccf529145ae0a70258eaf90a86",
+  "evaluation_games": 500,
+  "evaluation_seed": 5000000,
+  "policies": [
+    "--no-lookahead",
+    "--lookahead"
+  ],
+  "bootstrap_repetitions": 3000,
+  "bootstrap_seed": 20261012,
+  "learning": false,
+  "checkpoint_writes": false,
+  "checkpoint_sha256": "b695716fcb3df3d2077bfdc829e00d50a11496f745da799578912a80021a9244",
+  "started_at": "2026-10-12T23:37:18.194457+00:00",
+  "updated_at": "2026-10-12T23:37:32.330111+00:00",
+  "commands": {
+    "network": [
+      "./build/runs/lookahead-fresh-20261012-193130/2048_ai",
+      "--eval",
+      "--no-lookahead",
+      "--episodes",
+      "500",
+      "--seed",
+      "5000000",
+      "--model",
+      "./build/runs/efficiency-20261012-2311/frozen.pt",
+      "--csv",
+      "./build/runs/lookahead-fresh-20261012-193130/network-evaluation.csv",
+      "--delay-ms",
+      "0"
+    ],
+    "lookahead": [
+      "./build/runs/lookahead-fresh-20261012-193130/2048_ai",
+      "--eval",
+      "--lookahead",
+      "--episodes",
+      "500",
+      "--seed",
+      "5000000",
+      "--model",
+      "./build/runs/efficiency-20261012-2311/frozen.pt",
+      "--csv",
+      "./build/runs/lookahead-fresh-20261012-193130/lookahead-evaluation.csv",
+      "--delay-ms",
+      "0"
+    ]
+  },
+  "results": {
+    "network": {
+      "games": 500,
+      "mean_score": 6960.12,
+      "median_score": 6614.0,
+      "1024+": 120,
+      "2048+": 0,
+      "truncated": 0,
+      "process_seconds": 3.637100291904062,
+      "seconds": 3.17,
+      "moves": 230979,
+      "moves_per_second": 72965.81
+    },
+    "lookahead": {
+      "games": 500,
+      "mean_score": 10820.648,
+      "median_score": 11474.0,
+      "1024+": 325,
+      "2048+": 8,
+      "truncated": 0,
+      "process_seconds": 10.441217749845237,
+      "seconds": 10.23,
+      "moves": 326930,
+      "moves_per_second": 31956.67
+    }
+  },
+  "checkpoint_unchanged": true,
+  "paired_mean_score_difference": 3860.528,
+  "paired_bootstrap_95_interval": [
+    3395.752,
+    4311.56
+  ],
+  "finished_at": "2026-10-12T23:37:32.330098+00:00"
+}

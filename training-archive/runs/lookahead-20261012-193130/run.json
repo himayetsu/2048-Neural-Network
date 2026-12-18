@@ -1,0 +1,44 @@
+{
+  "status": "completed",
+  "visible": true,
+  "terminal_output": true,
+  "environment_step_budget": 2000000,
+  "evaluation_games": 500,
+  "evaluation_seed": 4000000,
+  "source_checkpoint": "./build/runs/efficiency-20261012-2311/frozen.pt",
+  "training_options": [
+    "--lookahead",
+    "--train-every",
+    "8"
+  ],
+  "started_at": "2026-10-12T23:32:42.730844+00:00",
+  "updated_at": "2026-10-12T23:35:50.171613+00:00",
+  "results": {
+    "frozen-lookahead": {
+      "mean_score": 10687.64,
+      "median_score": 11436.0,
+      "1024+": 325,
+      "2048+": 7
+    },
+    "trained-lookahead": {
+      "mean_score": 7410.896,
+      "median_score": 6486.0,
+      "1024+": 168,
+      "2048+": 11
+    },
+    "trained-greedy": {
+      "mean_score": 941.584,
+      "median_score": 858.0,
+      "1024+": 0,
+      "2048+": 0
+    }
+  },
+  "prototype_match": true,
+  "training": {
+    "seconds": 167.93,
+    "moves": 2000000,
+    "moves_per_second": 11909.58,
+    "completed_games": 4382
+  },
+  "finished_at": "2026-10-12T23:35:50.171609+00:00"
+}

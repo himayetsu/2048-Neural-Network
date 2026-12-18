@@ -1,0 +1,988 @@
+{
+  "status": "stopped",
+  "created_at": "2026-10-12T23:43:45.511014+00:00",
+  "working_directory": ".",
+  "initial_episodes": 131175,
+  "target_episodes": 1055000,
+  "requested_additional_episodes": 923825,
+  "source_checkpoint": "./build/runs/low-rate-20261012-193130/candidate.pt",
+  "original_run": "./build/runs/train-1000000-20261012-182155",
+  "visible": true,
+  "terminal_output": true,
+  "evaluation_visible": true,
+  "chunk_episodes": 50000,
+  "python": "python3",
+  "command": [
+    "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+    "--no-lookahead",
+    "--learning-rate",
+    "0.00001",
+    "--train-every",
+    "8"
+  ],
+  "evaluation_command": [
+    "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+    "--eval",
+    "--lookahead"
+  ],
+  "initialization_command": [
+    "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+    "--episodes",
+    "0",
+    "--lookahead"
+  ],
+  "initialize_training_from_best": true,
+  "final_best_evaluation_seed": 6000000,
+  "initial_best_metrics": {
+    "mean_score": 15291.28,
+    "median_score": 14740.0,
+    "games": 500,
+    "seed": 4000000,
+    "1024+": 432,
+    "2048+": 87
+  },
+  "training_settings": {
+    "learning_rate": 1e-05,
+    "gamma": 0.99,
+    "n_step": 1,
+    "symmetry": false,
+    "lookahead": false,
+    "train_every": 8,
+    "target_update_every": 125
+  },
+  "benchmark_policy": "lookahead",
+  "executable_sha256": "425127e68d315327897040ece18fb269bf43d986af088e3821373c00f8ca3e07",
+  "best_metrics": {
+    "games": 500,
+    "seed": 4000000,
+    "mean_score": 25569.768,
+    "median_score": 27140.0,
+    "tile_counts": {
+      "128": 500,
+      "256": 500,
+      "512": 500,
+      "1024": 493,
+      "2048": 300,
+      "4096": 17
+    },
+    "truncated_games": 0,
+    "csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0009/evaluation.csv",
+    "log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0009/evaluation.log",
+    "timing": {
+      "exit_code": 0,
+      "started_at": "2026-10-13T03:51:31.806745+00:00",
+      "finished_at": "2026-10-13T03:51:51.789990+00:00",
+      "elapsed_seconds": 19.983055250020698
+    }
+  },
+  "chunks": [
+    {
+      "index": 1,
+      "initial_episodes": 131175,
+      "target_episodes": 181175,
+      "directory": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0001",
+      "training_csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0001/training.csv",
+      "training_log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0001/training.log",
+      "snapshot": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0001/model.pt",
+      "training_command": [
+        "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+        "--no-lookahead",
+        "--learning-rate",
+        "0.00001",
+        "--train-every",
+        "8",
+        "--episodes",
+        "50000",
+        "--model",
+        "./build/runs/train-1000000-lookahead-20261012-193130/model.pt",
+        "--csv",
+        "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0001/training.csv",
+        "--delay-ms",
+        "0"
+      ],
+      "training_timing": {
+        "exit_code": 0,
+        "started_at": "2026-10-12T23:45:41.541941+00:00",
+        "finished_at": "2026-10-13T00:10:37.088751+00:00",
+        "elapsed_seconds": 1495.5558162501547
+      },
+      "checkpoint_state": {
+        "epsilon": 0.00999999046,
+        "steps": 69783075,
+        "episodes": 181175
+      },
+      "training_rows": 50000,
+      "evaluation": {
+        "games": 500,
+        "seed": 4000000,
+        "mean_score": 15394.864,
+        "median_score": 15306.0,
+        "tile_counts": {
+          "128": 500,
+          "256": 500,
+          "512": 500,
+          "1024": 425,
+          "2048": 78,
+          "4096": 0
+        },
+        "truncated_games": 0,
+        "csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0001/evaluation.csv",
+        "log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0001/evaluation.log",
+        "timing": {
+          "exit_code": 0,
+          "started_at": "2026-10-13T00:10:37.361655+00:00",
+          "finished_at": "2026-10-13T00:10:50.573682+00:00",
+          "elapsed_seconds": 13.211933707818389
+        }
+      },
+      "selected_as_best": true
+    },
+    {
+      "index": 2,
+      "initial_episodes": 181175,
+      "target_episodes": 231175,
+      "directory": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0002",
+      "training_csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0002/training.csv",
+      "training_log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0002/training.log",
+      "snapshot": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0002/model.pt",
+      "training_command": [
+        "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+        "--no-lookahead",
+        "--learning-rate",
+        "0.00001",
+        "--train-every",
+        "8",
+        "--episodes",
+        "50000",
+        "--model",
+        "./build/runs/train-1000000-lookahead-20261012-193130/model.pt",
+        "--csv",
+        "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0002/training.csv",
+        "--delay-ms",
+        "0"
+      ],
+      "training_timing": {
+        "exit_code": 0,
+        "started_at": "2026-10-13T00:10:50.786671+00:00",
+        "finished_at": "2026-10-13T00:36:40.252701+00:00",
+        "elapsed_seconds": 1549.4461631248705
+      },
+      "checkpoint_state": {
+        "epsilon": 0.00999999046,
+        "steps": 93669297,
+        "episodes": 231175
+      },
+      "training_rows": 50000,
+      "evaluation": {
+        "games": 500,
+        "seed": 4000000,
+        "mean_score": 18403.904,
+        "median_score": 16128.0,
+        "tile_counts": {
+          "128": 500,
+          "256": 499,
+          "512": 498,
+          "1024": 472,
+          "2048": 146,
+          "4096": 0
+        },
+        "truncated_games": 0,
+        "csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0002/evaluation.csv",
+        "log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0002/evaluation.log",
+        "timing": {
+          "exit_code": 0,
+          "started_at": "2026-10-13T00:36:40.518669+00:00",
+          "finished_at": "2026-10-13T00:36:55.752624+00:00",
+          "elapsed_seconds": 15.233833541860804
+        }
+      },
+      "selected_as_best": true
+    },
+    {
+      "index": 3,
+      "initial_episodes": 231175,
+      "target_episodes": 281175,
+      "directory": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0003",
+      "training_csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0003/training.csv",
+      "training_log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0003/training.log",
+      "snapshot": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0003/model.pt",
+      "training_command": [
+        "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+        "--no-lookahead",
+        "--learning-rate",
+        "0.00001",
+        "--train-every",
+        "8",
+        "--episodes",
+        "50000",
+        "--model",
+        "./build/runs/train-1000000-lookahead-20261012-193130/model.pt",
+        "--csv",
+        "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0003/training.csv",
+        "--delay-ms",
+        "0"
+      ],
+      "training_timing": {
+        "exit_code": 0,
+        "started_at": "2026-10-13T00:36:55.978939+00:00",
+        "finished_at": "2026-10-13T01:03:48.747473+00:00",
+        "elapsed_seconds": 1612.7719612091314
+      },
+      "checkpoint_state": {
+        "epsilon": 0.00999999046,
+        "steps": 118311479,
+        "episodes": 281175
+      },
+      "training_rows": 50000,
+      "evaluation": {
+        "games": 500,
+        "seed": 4000000,
+        "mean_score": 19694.56,
+        "median_score": 16306.0,
+        "tile_counts": {
+          "128": 500,
+          "256": 500,
+          "512": 500,
+          "1024": 471,
+          "2048": 192,
+          "4096": 0
+        },
+        "truncated_games": 0,
+        "csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0003/evaluation.csv",
+        "log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0003/evaluation.log",
+        "timing": {
+          "exit_code": 0,
+          "started_at": "2026-10-13T01:03:49.022732+00:00",
+          "finished_at": "2026-10-13T01:04:05.166881+00:00",
+          "elapsed_seconds": 16.144073915900663
+        }
+      },
+      "selected_as_best": true
+    },
+    {
+      "index": 4,
+      "initial_episodes": 281175,
+      "target_episodes": 331175,
+      "directory": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0004",
+      "training_csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0004/training.csv",
+      "training_log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0004/training.log",
+      "snapshot": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0004/model.pt",
+      "training_command": [
+        "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+        "--no-lookahead",
+        "--learning-rate",
+        "0.00001",
+        "--train-every",
+        "8",
+        "--episodes",
+        "50000",
+        "--model",
+        "./build/runs/train-1000000-lookahead-20261012-193130/model.pt",
+        "--csv",
+        "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0004/training.csv",
+        "--delay-ms",
+        "0"
+      ],
+      "training_timing": {
+        "exit_code": 0,
+        "started_at": "2026-10-13T01:04:05.385525+00:00",
+        "finished_at": "2026-10-13T01:31:29.149467+00:00",
+        "elapsed_seconds": 1643.761607709108
+      },
+      "checkpoint_state": {
+        "epsilon": 0.00999999046,
+        "steps": 143123770,
+        "episodes": 331175
+      },
+      "training_rows": 50000,
+      "evaluation": {
+        "games": 500,
+        "seed": 4000000,
+        "mean_score": 16486.56,
+        "median_score": 15732.0,
+        "tile_counts": {
+          "128": 500,
+          "256": 499,
+          "512": 498,
+          "1024": 461,
+          "2048": 93,
+          "4096": 0
+        },
+        "truncated_games": 0,
+        "csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0004/evaluation.csv",
+        "log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0004/evaluation.log",
+        "timing": {
+          "exit_code": 0,
+          "started_at": "2026-10-13T01:31:29.415057+00:00",
+          "finished_at": "2026-10-13T01:31:43.503070+00:00",
+          "elapsed_seconds": 14.087966084014624
+        }
+      },
+      "selected_as_best": false
+    },
+    {
+      "index": 5,
+      "initial_episodes": 331175,
+      "target_episodes": 381175,
+      "directory": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0005",
+      "training_csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0005/training.csv",
+      "training_log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0005/training.log",
+      "snapshot": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0005/model.pt",
+      "training_command": [
+        "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+        "--no-lookahead",
+        "--learning-rate",
+        "0.00001",
+        "--train-every",
+        "8",
+        "--episodes",
+        "50000",
+        "--model",
+        "./build/runs/train-1000000-lookahead-20261012-193130/model.pt",
+        "--csv",
+        "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0005/training.csv",
+        "--delay-ms",
+        "0"
+      ],
+      "training_timing": {
+        "exit_code": 0,
+        "started_at": "2026-10-13T01:31:43.505821+00:00",
+        "finished_at": "2026-10-13T01:58:55.270285+00:00",
+        "elapsed_seconds": 1631.7320606668945
+      },
+      "checkpoint_state": {
+        "epsilon": 0.00999999046,
+        "steps": 168064809,
+        "episodes": 381175
+      },
+      "training_rows": 50000,
+      "evaluation": {
+        "games": 500,
+        "seed": 4000000,
+        "mean_score": 20542.816,
+        "median_score": 16562.0,
+        "tile_counts": {
+          "128": 500,
+          "256": 500,
+          "512": 499,
+          "1024": 479,
+          "2048": 204,
+          "4096": 1
+        },
+        "truncated_games": 0,
+        "csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0005/evaluation.csv",
+        "log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0005/evaluation.log",
+        "timing": {
+          "exit_code": 0,
+          "started_at": "2026-10-13T01:58:55.544310+00:00",
+          "finished_at": "2026-10-13T01:59:11.880160+00:00",
+          "elapsed_seconds": 16.335698207840323
+        }
+      },
+      "selected_as_best": true
+    },
+    {
+      "index": 6,
+      "initial_episodes": 381175,
+      "target_episodes": 431175,
+      "directory": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0006",
+      "training_csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0006/training.csv",
+      "training_log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0006/training.log",
+      "snapshot": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0006/model.pt",
+      "training_command": [
+        "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+        "--no-lookahead",
+        "--learning-rate",
+        "0.00001",
+        "--train-every",
+        "8",
+        "--episodes",
+        "50000",
+        "--model",
+        "./build/runs/train-1000000-lookahead-20261012-193130/model.pt",
+        "--csv",
+        "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0006/training.csv",
+        "--delay-ms",
+        "0"
+      ],
+      "training_timing": {
+        "exit_code": 0,
+        "started_at": "2026-10-13T01:59:12.105043+00:00",
+        "finished_at": "2026-10-13T02:26:37.368806+00:00",
+        "elapsed_seconds": 1645.237782665994
+      },
+      "checkpoint_state": {
+        "epsilon": 0.00999999046,
+        "steps": 193223053,
+        "episodes": 431175
+      },
+      "training_rows": 50000,
+      "evaluation": {
+        "games": 500,
+        "seed": 4000000,
+        "mean_score": 18976.488,
+        "median_score": 16122.0,
+        "tile_counts": {
+          "128": 500,
+          "256": 500,
+          "512": 500,
+          "1024": 486,
+          "2048": 168,
+          "4096": 0
+        },
+        "truncated_games": 0,
+        "csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0006/evaluation.csv",
+        "log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0006/evaluation.log",
+        "timing": {
+          "exit_code": 0,
+          "started_at": "2026-10-13T02:26:37.641170+00:00",
+          "finished_at": "2026-10-13T02:26:53.643776+00:00",
+          "elapsed_seconds": 16.00243041710928
+        }
+      },
+      "selected_as_best": false
+    },
+    {
+      "index": 7,
+      "initial_episodes": 431175,
+      "target_episodes": 481175,
+      "directory": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0007",
+      "training_csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0007/training.csv",
+      "training_log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0007/training.log",
+      "snapshot": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0007/model.pt",
+      "training_command": [
+        "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+        "--no-lookahead",
+        "--learning-rate",
+        "0.00001",
+        "--train-every",
+        "8",
+        "--episodes",
+        "50000",
+        "--model",
+        "./build/runs/train-1000000-lookahead-20261012-193130/model.pt",
+        "--csv",
+        "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0007/training.csv",
+        "--delay-ms",
+        "0"
+      ],
+      "training_timing": {
+        "exit_code": 0,
+        "started_at": "2026-10-13T02:26:53.646540+00:00",
+        "finished_at": "2026-10-13T02:54:43.102634+00:00",
+        "elapsed_seconds": 1669.4376815841533
+      },
+      "checkpoint_state": {
+        "epsilon": 0.00999999046,
+        "steps": 218666956,
+        "episodes": 481175
+      },
+      "training_rows": 50000,
+      "evaluation": {
+        "games": 500,
+        "seed": 4000000,
+        "mean_score": 19142.56,
+        "median_score": 16144.0,
+        "tile_counts": {
+          "128": 500,
+          "256": 500,
+          "512": 500,
+          "1024": 486,
+          "2048": 159,
+          "4096": 2
+        },
+        "truncated_games": 0,
+        "csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0007/evaluation.csv",
+        "log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0007/evaluation.log",
+        "timing": {
+          "exit_code": 0,
+          "started_at": "2026-10-13T02:54:43.370043+00:00",
+          "finished_at": "2026-10-13T02:54:59.614089+00:00",
+          "elapsed_seconds": 16.243878582958132
+        }
+      },
+      "selected_as_best": false
+    },
+    {
+      "index": 8,
+      "initial_episodes": 481175,
+      "target_episodes": 531175,
+      "directory": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0008",
+      "training_csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0008/training.csv",
+      "training_log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0008/training.log",
+      "snapshot": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0008/model.pt",
+      "training_command": [
+        "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+        "--no-lookahead",
+        "--learning-rate",
+        "0.00001",
+        "--train-every",
+        "8",
+        "--episodes",
+        "50000",
+        "--model",
+        "./build/runs/train-1000000-lookahead-20261012-193130/model.pt",
+        "--csv",
+        "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0008/training.csv",
+        "--delay-ms",
+        "0"
+      ],
+      "training_timing": {
+        "exit_code": 0,
+        "started_at": "2026-10-13T02:54:59.617007+00:00",
+        "finished_at": "2026-10-13T03:23:07.687308+00:00",
+        "elapsed_seconds": 1688.0564041670877
+      },
+      "checkpoint_state": {
+        "epsilon": 0.00999999046,
+        "steps": 244355127,
+        "episodes": 531175
+      },
+      "training_rows": 50000,
+      "evaluation": {
+        "games": 500,
+        "seed": 4000000,
+        "mean_score": 18948.824,
+        "median_score": 16092.0,
+        "tile_counts": {
+          "128": 500,
+          "256": 500,
+          "512": 500,
+          "1024": 482,
+          "2048": 163,
+          "4096": 1
+        },
+        "truncated_games": 0,
+        "csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0008/evaluation.csv",
+        "log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0008/evaluation.log",
+        "timing": {
+          "exit_code": 0,
+          "started_at": "2026-10-13T03:23:07.962487+00:00",
+          "finished_at": "2026-10-13T03:23:23.984731+00:00",
+          "elapsed_seconds": 16.0220892499201
+        }
+      },
+      "selected_as_best": false
+    },
+    {
+      "index": 9,
+      "initial_episodes": 531175,
+      "target_episodes": 581175,
+      "directory": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0009",
+      "training_csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0009/training.csv",
+      "training_log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0009/training.log",
+      "snapshot": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0009/model.pt",
+      "training_command": [
+        "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+        "--no-lookahead",
+        "--learning-rate",
+        "0.00001",
+        "--train-every",
+        "8",
+        "--episodes",
+        "50000",
+        "--model",
+        "./build/runs/train-1000000-lookahead-20261012-193130/model.pt",
+        "--csv",
+        "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0009/training.csv",
+        "--delay-ms",
+        "0"
+      ],
+      "training_timing": {
+        "exit_code": 0,
+        "started_at": "2026-10-13T03:23:23.987915+00:00",
+        "finished_at": "2026-10-13T03:51:31.535693+00:00",
+        "elapsed_seconds": 1687.5532023329288
+      },
+      "checkpoint_state": {
+        "epsilon": 0.00999999046,
+        "steps": 270155917,
+        "episodes": 581175
+      },
+      "training_rows": 50000,
+      "evaluation": {
+        "games": 500,
+        "seed": 4000000,
+        "mean_score": 25569.768,
+        "median_score": 27140.0,
+        "tile_counts": {
+          "128": 500,
+          "256": 500,
+          "512": 500,
+          "1024": 493,
+          "2048": 300,
+          "4096": 17
+        },
+        "truncated_games": 0,
+        "csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0009/evaluation.csv",
+        "log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0009/evaluation.log",
+        "timing": {
+          "exit_code": 0,
+          "started_at": "2026-10-13T03:51:31.806745+00:00",
+          "finished_at": "2026-10-13T03:51:51.789990+00:00",
+          "elapsed_seconds": 19.983055250020698
+        }
+      },
+      "selected_as_best": true
+    },
+    {
+      "index": 10,
+      "initial_episodes": 581175,
+      "target_episodes": 631175,
+      "directory": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0010",
+      "training_csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0010/training.csv",
+      "training_log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0010/training.log",
+      "snapshot": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0010/model.pt",
+      "training_command": [
+        "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+        "--no-lookahead",
+        "--learning-rate",
+        "0.00001",
+        "--train-every",
+        "8",
+        "--episodes",
+        "50000",
+        "--model",
+        "./build/runs/train-1000000-lookahead-20261012-193130/model.pt",
+        "--csv",
+        "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0010/training.csv",
+        "--delay-ms",
+        "0"
+      ],
+      "training_timing": {
+        "exit_code": 0,
+        "started_at": "2026-10-13T03:51:52.001950+00:00",
+        "finished_at": "2026-10-13T04:20:19.646685+00:00",
+        "elapsed_seconds": 1707.644738458097
+      },
+      "checkpoint_state": {
+        "epsilon": 0.00999999046,
+        "steps": 296132607,
+        "episodes": 631175
+      },
+      "training_rows": 50000,
+      "evaluation": {
+        "games": 500,
+        "seed": 4000000,
+        "mean_score": 20467.128,
+        "median_score": 16416.0,
+        "tile_counts": {
+          "128": 500,
+          "256": 500,
+          "512": 500,
+          "1024": 479,
+          "2048": 198,
+          "4096": 0
+        },
+        "truncated_games": 0,
+        "csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0010/evaluation.csv",
+        "log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0010/evaluation.log",
+        "timing": {
+          "exit_code": 0,
+          "started_at": "2026-10-13T04:20:19.923656+00:00",
+          "finished_at": "2026-10-13T04:20:37.129467+00:00",
+          "elapsed_seconds": 17.20575545798056
+        }
+      },
+      "selected_as_best": false
+    },
+    {
+      "index": 11,
+      "initial_episodes": 631175,
+      "target_episodes": 681175,
+      "directory": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0011",
+      "training_csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0011/training.csv",
+      "training_log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0011/training.log",
+      "snapshot": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0011/model.pt",
+      "training_command": [
+        "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+        "--no-lookahead",
+        "--learning-rate",
+        "0.00001",
+        "--train-every",
+        "8",
+        "--episodes",
+        "50000",
+        "--model",
+        "./build/runs/train-1000000-lookahead-20261012-193130/model.pt",
+        "--csv",
+        "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0011/training.csv",
+        "--delay-ms",
+        "0"
+      ],
+      "training_timing": {
+        "exit_code": 0,
+        "started_at": "2026-10-13T04:20:37.132644+00:00",
+        "finished_at": "2026-10-13T04:48:57.858013+00:00",
+        "elapsed_seconds": 1700.7220383340027
+      },
+      "checkpoint_state": {
+        "epsilon": 0.00999999046,
+        "steps": 322020630,
+        "episodes": 681175
+      },
+      "training_rows": 50000,
+      "evaluation": {
+        "games": 500,
+        "seed": 4000000,
+        "mean_score": 21690.272,
+        "median_score": 17938.0,
+        "tile_counts": {
+          "128": 500,
+          "256": 498,
+          "512": 497,
+          "1024": 487,
+          "2048": 243,
+          "4096": 2
+        },
+        "truncated_games": 0,
+        "csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0011/evaluation.csv",
+        "log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0011/evaluation.log",
+        "timing": {
+          "exit_code": 0,
+          "started_at": "2026-10-13T04:48:58.128498+00:00",
+          "finished_at": "2026-10-13T04:49:15.580303+00:00",
+          "elapsed_seconds": 17.451763125136495
+        }
+      },
+      "selected_as_best": false
+    },
+    {
+      "index": 12,
+      "initial_episodes": 681175,
+      "target_episodes": 731175,
+      "directory": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0012",
+      "training_csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0012/training.csv",
+      "training_log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0012/training.log",
+      "snapshot": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0012/model.pt",
+      "training_command": [
+        "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+        "--no-lookahead",
+        "--learning-rate",
+        "0.00001",
+        "--train-every",
+        "8",
+        "--episodes",
+        "50000",
+        "--model",
+        "./build/runs/train-1000000-lookahead-20261012-193130/model.pt",
+        "--csv",
+        "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0012/training.csv",
+        "--delay-ms",
+        "0"
+      ],
+      "training_timing": {
+        "exit_code": 0,
+        "started_at": "2026-10-13T04:49:15.583925+00:00",
+        "finished_at": "2026-10-13T05:17:53.959959+00:00",
+        "elapsed_seconds": 1718.3471657501068
+      },
+      "checkpoint_state": {
+        "epsilon": 0.00999999046,
+        "steps": 348102560,
+        "episodes": 731175
+      },
+      "training_rows": 50000,
+      "evaluation": {
+        "games": 500,
+        "seed": 4000000,
+        "mean_score": 25245.472,
+        "median_score": 26962.0,
+        "tile_counts": {
+          "128": 500,
+          "256": 499,
+          "512": 499,
+          "1024": 492,
+          "2048": 325,
+          "4096": 4
+        },
+        "truncated_games": 0,
+        "csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0012/evaluation.csv",
+        "log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0012/evaluation.log",
+        "timing": {
+          "exit_code": 0,
+          "started_at": "2026-10-13T05:17:54.234164+00:00",
+          "finished_at": "2026-10-13T05:18:14.292966+00:00",
+          "elapsed_seconds": 20.05864083301276
+        }
+      },
+      "selected_as_best": false
+    },
+    {
+      "index": 13,
+      "initial_episodes": 731175,
+      "target_episodes": 781175,
+      "directory": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0013",
+      "training_csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0013/training.csv",
+      "training_log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0013/training.log",
+      "snapshot": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0013/model.pt",
+      "training_command": [
+        "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+        "--no-lookahead",
+        "--learning-rate",
+        "0.00001",
+        "--train-every",
+        "8",
+        "--episodes",
+        "50000",
+        "--model",
+        "./build/runs/train-1000000-lookahead-20261012-193130/model.pt",
+        "--csv",
+        "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0013/training.csv",
+        "--delay-ms",
+        "0"
+      ],
+      "training_timing": {
+        "exit_code": 0,
+        "started_at": "2026-10-13T05:18:14.296318+00:00",
+        "finished_at": "2026-10-13T05:47:01.196301+00:00",
+        "elapsed_seconds": 1727.0236881249584
+      },
+      "checkpoint_state": {
+        "epsilon": 0.00999999046,
+        "steps": 374147790,
+        "episodes": 781175
+      },
+      "training_rows": 50000,
+      "evaluation": {
+        "games": 500,
+        "seed": 4000000,
+        "mean_score": 24041.48,
+        "median_score": 22376.0,
+        "tile_counts": {
+          "128": 500,
+          "256": 499,
+          "512": 498,
+          "1024": 494,
+          "2048": 252,
+          "4096": 21
+        },
+        "truncated_games": 0,
+        "csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0013/evaluation.csv",
+        "log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0013/evaluation.log",
+        "timing": {
+          "exit_code": 0,
+          "started_at": "2026-10-13T05:47:01.466964+00:00",
+          "finished_at": "2026-10-13T05:47:21.128702+00:00",
+          "elapsed_seconds": 19.662168541923165
+        }
+      },
+      "selected_as_best": false
+    },
+    {
+      "index": 14,
+      "initial_episodes": 781175,
+      "target_episodes": 831175,
+      "directory": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0014",
+      "training_csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0014/training.csv",
+      "training_log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0014/training.log",
+      "snapshot": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0014/model.pt",
+      "training_command": [
+        "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+        "--no-lookahead",
+        "--learning-rate",
+        "0.00001",
+        "--train-every",
+        "8",
+        "--episodes",
+        "50000",
+        "--model",
+        "./build/runs/train-1000000-lookahead-20261012-193130/model.pt",
+        "--csv",
+        "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0014/training.csv",
+        "--delay-ms",
+        "0"
+      ],
+      "training_timing": {
+        "exit_code": 0,
+        "started_at": "2026-10-13T05:47:21.132549+00:00",
+        "finished_at": "2026-10-13T06:10:20.759296+00:00",
+        "elapsed_seconds": 1379.5551217079628
+      },
+      "checkpoint_state": {
+        "epsilon": 0.00999999046,
+        "steps": 394924456,
+        "episodes": 821071
+      },
+      "training_rows": 39896
+    }
+  ],
+  "started_at": "2026-10-12T23:45:41.014286+00:00",
+  "completed_episodes": 821071,
+  "training_rows": 689896,
+  "truncated_training_games": 0,
+  "model_path": "./build/runs/train-1000000-lookahead-20261012-193130/model.pt",
+  "best_model_path": "./build/runs/train-1000000-lookahead-20261012-193130/best.pt",
+  "training_csv": "./build/runs/train-1000000-lookahead-20261012-193130/training.csv",
+  "training_log": "./build/runs/train-1000000-lookahead-20261012-193130/training.log",
+  "evaluation_log": "./build/runs/train-1000000-lookahead-20261012-193130/evaluation.log",
+  "updated_at": "2026-10-13T06:10:20.982692+00:00",
+  "active_command": [
+    "./build/runs/train-1000000-lookahead-20261012-193130/2048_ai",
+    "--no-lookahead",
+    "--learning-rate",
+    "0.00001",
+    "--train-every",
+    "8",
+    "--episodes",
+    "50000",
+    "--model",
+    "./build/runs/train-1000000-lookahead-20261012-193130/model.pt",
+    "--csv",
+    "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0014/training.csv",
+    "--delay-ms",
+    "0"
+  ],
+  "phase_started_at": "2026-10-13T05:47:21.132549+00:00",
+  "last_phase_timing": {
+    "exit_code": 0,
+    "started_at": "2026-10-13T05:47:21.132549+00:00",
+    "finished_at": "2026-10-13T06:10:20.759296+00:00",
+    "elapsed_seconds": 1379.5551217079628
+  },
+  "checkpoint_state": {
+    "epsilon": 0.00999999046,
+    "steps": 394924456,
+    "episodes": 821071
+  },
+  "best_checkpoint_state": {
+    "epsilon": 0.00999999046,
+    "steps": 270155917,
+    "episodes": 581175
+  },
+  "current_chunk": 14,
+  "active_training_csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0014/training.csv",
+  "active_training_log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0014/training.log",
+  "high_score": 36044,
+  "max_tile_ever": 2048,
+  "active_evaluation_model": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0013/model.pt",
+  "active_evaluation_csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0013/evaluation.csv",
+  "active_evaluation_log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0013/evaluation.log",
+  "active_evaluation_seed": 4000000,
+  "best_snapshot": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0009/model.pt",
+  "latest_evaluation": {
+    "games": 500,
+    "seed": 4000000,
+    "mean_score": 24041.48,
+    "median_score": 22376.0,
+    "tile_counts": {
+      "128": 500,
+      "256": 499,
+      "512": 498,
+      "1024": 494,
+      "2048": 252,
+      "4096": 21
+    },
+    "truncated_games": 0,
+    "csv": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0013/evaluation.csv",
+    "log": "./build/runs/train-1000000-lookahead-20261012-193130/chunks/chunk-0013/evaluation.log",
+    "timing": {
+      "exit_code": 0,
+      "started_at": "2026-10-13T05:47:01.466964+00:00",
+      "finished_at": "2026-10-13T05:47:21.128702+00:00",
+      "elapsed_seconds": 19.662168541923165
+    }
+  },
+  "stopped_at": "2026-10-13T06:10:20.982688+00:00",
+  "stop_reason": "Training stopped before the chunk completed; benchmark skipped"
+}

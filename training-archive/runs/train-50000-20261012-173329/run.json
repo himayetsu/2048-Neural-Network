@@ -1,0 +1,38 @@
+{
+  "status": "stopped",
+  "created_at": "2026-10-12T21:33:29.970031+00:00",
+  "source_checkpoint": "./build/verification/trained-42.pt",
+  "initial_episodes": 5000,
+  "requested_additional_episodes": 50000,
+  "target_episodes": 55000,
+  "command": [
+    "./build/2048_ai",
+    "--no-render",
+    "--episodes",
+    "50000",
+    "--model",
+    "./build/runs/train-50000-20261012-173329/model.pt",
+    "--csv",
+    "./build/runs/train-50000-20261012-173329/training.csv"
+  ],
+  "evaluation_command": [
+    "./build/2048_ai",
+    "--eval",
+    "--no-render",
+    "--episodes",
+    "200",
+    "--seed",
+    "2000000",
+    "--model",
+    "./build/runs/train-50000-20261012-173329/model.pt",
+    "--csv",
+    "./build/runs/train-50000-20261012-173329/evaluation.csv",
+    "--quiet"
+  ],
+  "working_directory": ".",
+  "updated_at": "2026-10-12T22:02:55.370654+00:00",
+  "started_at": "2026-10-12T21:33:29.997776+00:00",
+  "training_exit_code": 0,
+  "completed_episodes": 52534,
+  "training_finished_at": "2026-10-12T22:02:55.370348+00:00"
+}

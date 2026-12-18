@@ -1,0 +1,24 @@
+{
+  "training_speed_ratio": 1.7628383983108362,
+  "tuning_lookahead_vs_frozen": {
+    "paired_score_gain": 4603.64,
+    "bootstrap_95": [
+      4025.48,
+      5179.616
+    ]
+  },
+  "fresh_lookahead_vs_frozen_lookahead": {
+    "paired_score_gain": 4366.768,
+    "bootstrap_95": [
+      3777.72,
+      4983.856
+    ]
+  },
+  "fresh_direct_vs_frozen_direct": {
+    "paired_score_gain": 262.2,
+    "bootstrap_95": [
+      -198.576,
+      725.624
+    ]
+  }
+}
