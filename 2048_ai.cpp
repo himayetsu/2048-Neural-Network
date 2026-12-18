@@ -1,6 +1,8 @@
 #include "training.cpp"
 #include "training_visualization.cpp"
 
+#include <torch/mps.h>
+
 #include <algorithm>
 #include <charconv>
 #include <chrono>
@@ -29,8 +31,23 @@ struct Options {
     std::optional<double> learning_rate;
     std::optional<int> n_step, train_every;
     std::optional<bool> symmetry, lookahead;
-    std::string model = "2048_model.pt", csv;
+    std::string model = "2048_model.pt", csv, device = "auto";
 };
+torch::Device training_device(const std::string& name) {
+    if (name == "cpu") return torch::kCPU;
+    if (name == "mps") {
+        if (!torch::mps::is_available())
+            throw std::runtime_error("The Apple GPU (MPS) is unavailable in this LibTorch installation or session");
+        return torch::kMPS;
+    }
+    if (name == "cuda") {
+        if (!torch::cuda::is_available())
+            throw std::runtime_error("CUDA is unavailable in this LibTorch installation or session");
+        return torch::kCUDA;
+    }
+    if (name == "auto") return torch::cuda::is_available() ? torch::kCUDA : torch::kCPU;
+    throw std::invalid_argument("--device requires auto, cpu, cuda, or mps");
+}
 int64_t integer(const std::string& text, const std::string& option) {
     int64_t number = 0;
     const auto result = std::from_chars(text.data(), text.data() + text.size(), number);
@@ -61,6 +78,7 @@ void help() {
     std::cout << "2048 AI Neural Network\nUsage: 2048_ai [options]\n"
         << "  --episodes N          Additional games (default: training 10000, evaluation 20)\n"
         << "  --model PATH          Checkpoint (default 2048_model.pt)\n"
+        << "  --device NAME         auto (CUDA/CPU), cpu, cuda, or mps (Apple GPU)\n"
         << "  --no-render           Run without graphics\n"
         << "  --eval                Evaluate saved policy; no learning or model saves\n"
         << "  --lookahead           Plan through moves and random spawns using the network\n"
@@ -107,6 +125,7 @@ int main(int argc, char** argv) {
             else if (arg == "--gamma") options.gamma = discount(value());
             else if (arg == "--learning-rate") options.learning_rate = learning_rate(value());
             else if (arg == "--model") options.model = value();
+            else if (arg == "--device") options.device = value();
             else if (arg == "--csv") options.csv = value();
             else if (arg == "--episodes" || arg == "--delay-ms" || arg == "--n-step" || arg == "--train-every") {
                 const auto n = integer(value(), arg);
@@ -138,7 +157,7 @@ int main(int argc, char** argv) {
         std::signal(SIGTERM, signal_handler);
         // Avoid CPU thread oversubscription for this small fully connected network.
         torch::set_num_threads(1);
-        const torch::Device device(torch::cuda::is_available() ? torch::kCUDA : torch::kCPU);
+        const auto device = training_device(options.device);
         ai2048::TrainingConfig config;
         config.seed = options.seed;
         config.exploration_steps = options.exploration_steps;
